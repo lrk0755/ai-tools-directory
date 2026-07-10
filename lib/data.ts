@@ -376,5 +376,18 @@ export const TOOLS_DATA = [
     topics: ['motion-capture', 'ai', 'computer-vision', '3d', 'animation'],
     updated_at: '2026-03-14T00:00:00Z',
     owner: { avatar_url: 'https://avatars.githubusercontent.com/u/1?v=4', login: 'freemocap' }
+  },
+  {
+    id: 30,
+    name: 'AI Router OpenAI-Compatible Examples',
+    full_name: 'airouter-dev/ai-router-openai-compatible-examples',
+    description: 'Open-source setup examples for OpenAI-compatible endpoints: cURL, Python, Node.js, Cursor, Continue, LiteLLM, Open WebUI, localized landing pages, and BYOK smoke-test checklists.',
+    html_url: 'https://github.com/airouter-dev/ai-router-openai-compatible-examples',
+    stargazers_count: 0,
+    forks_count: 0,
+    language: 'Markdown',
+    topics: ['ai', 'openai-compatible', 'api', 'sdk', 'tutorial', 'byok', 'cursor', 'litellm'],
+    updated_at: '2026-07-10T00:00:00Z',
+    owner: { avatar_url: 'https://avatars.githubusercontent.com/u/299943165?v=4', login: 'airouter-dev' }
   }
 ]
