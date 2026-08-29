@@ -376,5 +376,18 @@ export const TOOLS_DATA = [
     topics: ['motion-capture', 'ai', 'computer-vision', '3d', 'animation'],
     updated_at: '2026-03-14T00:00:00Z',
     owner: { avatar_url: 'https://avatars.githubusercontent.com/u/1?v=4', login: 'freemocap' }
+  },
+  {
+    id: 1232322871,
+    name: 'agent-qa',
+    full_name: 'vostride/agent-qa',
+    description: 'Source-available QA agent for running natural-language web and mobile tests with execution memory and UI adaptation.',
+    html_url: 'https://github.com/vostride/agent-qa',
+    stargazers_count: 934,
+    forks_count: 15,
+    language: 'TypeScript',
+    topics: ['ai-agents', 'ai-testing', 'browser-automation', 'developer-tools', 'end-to-end-testing', 'mcp', 'playwright', 'qa-automation'],
+    updated_at: '2026-08-29T21:14:20Z',
+    owner: { avatar_url: 'https://avatars.githubusercontent.com/u/266585013?v=4', login: 'vostride' }
   }
 ]
